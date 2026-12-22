@@ -563,7 +563,7 @@
         e.mats[0].color.setHex(on ? 0xb84a4a : 0x4c5442);
         e.mats[1].color.setHex(on ? 0xc06050 : 0x8d6a4c);
       }
-      if (dist > 1.2) {
+      if (dist > 1.75) {
         var nx = g.position.x + (dx / dist) * e.speed * dt;
         var nz = g.position.z + (dz / dist) * e.speed * dt;
         var v = new T.Vector3(nx, 0, nz);
@@ -582,7 +582,7 @@
       } else {
         e.atkCd -= dt;
         if (e.atkCd <= 0) {
-          e.atkCd = 1.0;
+          e.atkCd = 1.15;
           e.armR.rotation.x = -1.4;
           hurtPlayer(9);
         }
